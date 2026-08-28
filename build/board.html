@@ -10,20 +10,22 @@
   .board-photo { aspect-ratio:4/5; overflow:hidden; background:var(--paper-3); }
   .board-photo img { width:100%; height:100%; object-fit:cover; object-position:center top; display:block; }
   .board-grid-officers .board-card:nth-child(4n) { border-right:none; }
-  .board-grid-officers .board-card:nth-child(n+5) { border-bottom:none; }
+  .board-grid-officers .board-card:nth-child(n+9) { border-bottom:none; }
   .board-grid-chairs .board-card:nth-child(3n) { border-right:none; }
   .board-grid-chairs .board-card:nth-child(n+4) { border-bottom:none; }
+  .board-grid-vc .board-card:nth-child(3n) { border-right:none; }
+  .board-grid-vc .board-card:nth-child(n+4) { border-bottom:none; }
   @media (max-width: 900px) {
-    .board-grid-officers, .board-grid-chairs { grid-template-columns: repeat(2, 1fr) !important; }
-    .board-grid-officers .board-card, .board-grid-chairs .board-card {
+    .board-grid-officers, .board-grid-chairs, .board-grid-vc { grid-template-columns: repeat(2, 1fr) !important; }
+    .board-grid-officers .board-card, .board-grid-chairs .board-card, .board-grid-vc .board-card {
       border-right: 1px solid var(--rule);
       border-bottom: 1px solid var(--rule);
     }
-    .board-grid-officers .board-card:nth-child(2n), .board-grid-chairs .board-card:nth-child(2n) { border-right: none; }
+    .board-grid-officers .board-card:nth-child(2n), .board-grid-chairs .board-card:nth-child(2n), .board-grid-vc .board-card:nth-child(2n) { border-right: none; }
   }
   @media (max-width: 600px) {
-    .board-grid-officers, .board-grid-chairs { grid-template-columns: 1fr !important; }
-    .board-grid-officers .board-card, .board-grid-chairs .board-card { border-right: none; }
+    .board-grid-officers, .board-grid-chairs, .board-grid-vc { grid-template-columns: 1fr !important; }
+    .board-grid-officers .board-card, .board-grid-chairs .board-card, .board-grid-vc .board-card { border-right: none; }
   }
 </style>
 </head>
@@ -35,7 +37,7 @@
     <div class="page-header-meta">
       <span>§ Board</span>
       <span>Spring 2026</span>
-      <span>14 members</span>
+      <span>21 members</span>
     </div>
     <div class="page-hero-grid" style="display:grid; grid-template-columns:1.2fr 1fr; gap:64px; align-items:end">
       <h1 class="display" style="font-size:clamp(56px,7vw,108px); margin:0">
@@ -53,6 +55,13 @@
     <div class="board-grid-officers" style="display:grid; grid-template-columns:repeat(4,1fr); gap:0; border-top:1px solid var(--ink-900)">
 
       <div class="board-card">
+        <div class="board-photo"><img src="images/team/joaquin_garcia_argibay.jpg" alt="Joaquin Garcia Argibay" /></div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">President</div>
+        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Joaquin Garcia Argibay</h3>
+        <a href="mailto:gajoaco@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">gajoaco@wharton.upenn.edu</a>
+      </div>
+
+      <div class="board-card">
         <div class="board-photo"><img src="images/team/wade_parzick.jpg" alt="Wade Parzick" /></div>
         <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Co-President</div>
         <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Wade Parzick</h3>
@@ -60,10 +69,59 @@
       </div>
 
       <div class="board-card">
-        <div class="board-photo"><img src="images/team/joaquin_garcia_argibay.jpg" alt="Joaquin Garcia Argibay" /></div>
-        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Co-President</div>
-        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Joaquin Garcia Argibay</h3>
-        <a href="mailto:gajoaco@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">gajoaco@wharton.upenn.edu</a>
+        <div class="board-photo"><img src="images/team/elani_bui.jpg" alt="Elani Bui" /></div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Corporate Chair</div>
+        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Elani Bui</h3>
+        <a href="mailto:elanibui@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">elanibui@wharton.upenn.edu</a>
+      </div>
+
+      <div class="board-card">
+        <div class="board-photo"><img src="images/team/nick_pienkos.jpg" alt="Nick Pienkos" /></div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Finance Chair</div>
+        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Nick Pienkos</h3>
+        <a href="mailto:pienkn21@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">pienkn21@wharton.upenn.edu</a>
+      </div>
+
+      <div class="board-card">
+        <div class="board-photo"><img src="images/team/daniela_lopez.JPG" alt="Daniela Lopez" /></div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Outreach Chair</div>
+        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Daniela Lopez</h3>
+        <a href="mailto:byerlop8@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">byerlop8@wharton.upenn.edu</a>
+      </div>
+
+      <div class="board-card">
+        <div class="board-photo"><img src="images/team/marianna_zamora.jpg" alt="Marianna Zamora" /></div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Outreach Chair</div>
+        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Marianna Zamora</h3>
+        <a href="mailto:mzamorac@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">mzamorac@wharton.upenn.edu</a>
+      </div>
+
+      <div class="board-card">
+        <div class="board-photo"><img src="images/team/sasha_bauhs.jpg" alt="Sasha Bauhs" /></div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Operations Chair</div>
+        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Sasha Bauhs</h3>
+        <a href="mailto:sbauhs@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">sbauhs@wharton.upenn.edu</a>
+      </div>
+
+      <div class="board-card">
+        <div class="board-photo"><img src="images/team/trenton_ryu.jpg" alt="Trenton Ryu" /></div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Operations Chair</div>
+        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Trenton Ryu</h3>
+        <a href="mailto:tryu@sas.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">tryu@sas.upenn.edu</a>
+      </div>
+
+      <div class="board-card">
+        <div class="board-photo"><img src="images/team/abraham_friedman.jpg" alt="Abraham Friedman" /></div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Product Committee Chair</div>
+        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Abraham Friedman</h3>
+        <a href="mailto:ahfb@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">ahfb@wharton.upenn.edu</a>
+      </div>
+
+      <div class="board-card">
+        <div class="board-photo"><img src="images/team/robert_solomon.jpg" alt="Robert Solomon" /></div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Investment Committee Chair</div>
+        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Robert Solomon</h3>
+        <a href="mailto:robdsol@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">robdsol@wharton.upenn.edu</a>
       </div>
 
       <div class="board-card">
@@ -74,38 +132,10 @@
       </div>
 
       <div class="board-card">
-        <div class="board-photo"><img src="images/team/kevin_bal.jpg" alt="Kevin Balderrama" /></div>
-        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Corporate Chair</div>
-        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Kevin Balderrama</h3>
-        <a href="mailto:kevinbal@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">kevinbal@wharton.upenn.edu</a>
-      </div>
-
-      <div class="board-card">
-        <div class="board-photo"><img src="images/team/sebastian_dallesio.jpg" alt="Sebastian D'Alessio" /></div>
-        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Finance Chair</div>
-        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Sebastian D'Alessio</h3>
-        <a href="mailto:sdaless@sas.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">sdaless@sas.upenn.edu</a>
-      </div>
-
-      <div class="board-card">
-        <div class="board-photo"><img src="images/team/marianna_zamora.jpg" alt="Marianna Zamora" /></div>
-        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Outreach &amp; Engagement Chair</div>
-        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Marianna Zamora</h3>
-        <a href="mailto:mariannaz@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">mariannaz@wharton.upenn.edu</a>
-      </div>
-
-      <div class="board-card">
-        <div class="board-photo"><img src="images/team/justin_chen.png" alt="Justin Chen" /></div>
+        <div class="board-photo"><img src="images/team/justin_chen.jpg" alt="Justin Chen" /></div>
         <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Technology Chair</div>
         <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Justin Chen</h3>
         <a href="mailto:justic@seas.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">justic@seas.upenn.edu</a>
-      </div>
-
-      <div class="board-card">
-        <div class="board-photo"><img src="images/team/trenton_ryu.jpg" alt="Trenton Ryu" /></div>
-        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Operations Chair</div>
-        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Trenton Ryu</h3>
-        <a href="mailto:tryu@sas.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">tryu@sas.upenn.edu</a>
       </div>
 
     </div>
@@ -120,45 +150,84 @@
     <div class="board-grid-chairs" style="display:grid; grid-template-columns:repeat(3,1fr); gap:0; border-top:1px solid var(--ink-900)">
 
       <div class="board-card">
-        <div class="board-photo"><img src="images/team/deborah_jacklin.png" alt="Deborah Jacklin" /></div>
-        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">North American Committee Chair</div>
-        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Deborah Jacklin</h3>
-        <a href="mailto:djacklin@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">djacklin@wharton.upenn.edu</a>
+        <div class="board-photo"><img src="images/team/alex_golubchik.JPG" alt="Alek Golubchik" /></div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">North America Committee Chair</div>
+        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Alek Golubchik</h3>
+        <a href="mailto:alekgol@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">alekgol@wharton.upenn.edu</a>
       </div>
 
       <div class="board-card">
         <div class="board-photo"><img src="images/team/rey_ventura.jpg" alt="Rey Ventura" /></div>
-        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Latin American Committee Chair</div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Latin America Committee Chair</div>
         <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Rey Ventura</h3>
         <a href="mailto:reyven@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">reyven@wharton.upenn.edu</a>
       </div>
 
       <div class="board-card">
-        <div class="board-photo"><img src="images/team/robert_solomon.jpg" alt="Robert Dennis Solomon" /></div>
-        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">European Committee Chair</div>
-        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Robert Dennis Solomon</h3>
+        <div class="board-photo"><img src="images/team/robert_solomon.jpg" alt="Robert Solomon" /></div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Europe Committee Chair</div>
+        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Robert Solomon</h3>
         <a href="mailto:robdsol@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">robdsol@wharton.upenn.edu</a>
       </div>
 
       <div class="board-card">
-        <div class="board-photo"><img src="images/team/simon_thomas.jpg" alt="Simon Thomas" /></div>
-        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Middle Eastern Committee Chair</div>
-        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Simon Thomas</h3>
-        <a href="mailto:thomassi@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">thomassi@wharton.upenn.edu</a>
+        <div class="board-photo"><img src="images/team/aashir_sura.jpg" alt="Aashir Sura" /></div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">South Asia Committee Chair</div>
+        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Aashir Sura</h3>
+        <a href="mailto:aashirsura@gmail.com" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">aashirsura@gmail.com</a>
       </div>
 
       <div class="board-card">
-        <div class="board-photo"><img src="images/team/tony_kim.jpg" alt="Tony Kim" /></div>
-        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">East Asian Committee Chair</div>
-        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Tony Kim</h3>
-        <a href="mailto:kimtony@sas.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">kimtony@sas.upenn.edu</a>
+        <div class="board-photo"><img src="images/team/jiyoung_ahn.jpg" alt="Jiyoung Ahn" /></div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">East Asia Committee Chair</div>
+        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Jiyoung Ahn</h3>
+        <a href="mailto:ahnji0@sas.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">ahnji0@sas.upenn.edu</a>
       </div>
 
       <div class="board-card">
-        <div class="board-photo"><img src="images/team/shawn_gutierrez.jpg" alt="Shawn Gutierrez" /></div>
-        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">South Asian Committee Chair</div>
-        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Shawn Gutierrez</h3>
-        <a href="mailto:shawngut@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">shawngut@wharton.upenn.edu</a>
+        <div class="board-photo"><img src="images/team/ernest_lai.jpg" alt="Ernest Lai" /></div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Middle East &amp; Africa Committee Chair</div>
+        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Ernest Lai</h3>
+        <a href="mailto:elai9@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">elai9@wharton.upenn.edu</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section style="padding:64px 0">
+  <div class="container-wide">
+    <div class="section-head">
+      <div><div class="n">§ 03 — Vice chairs</div><h2>Vice Chairs.</h2></div>
+    </div>
+    <div class="board-grid-vc" style="display:grid; grid-template-columns:repeat(3,1fr); gap:0; border-top:1px solid var(--ink-900)">
+
+      <div class="board-card">
+        <div class="board-photo"><img src="images/team/samyam_Khatiwada.JPG" alt="Samyam Khatiwada" /></div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">North America Committee Vice Chair</div>
+        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Samyam Khatiwada</h3>
+        <a href="mailto:samyamk@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">samyamk@wharton.upenn.edu</a>
+      </div>
+
+      <div class="board-card">
+        <div class="board-photo"><img src="images/team/milan_stocker.jpg" alt="Milan Stocker" /></div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Latin America Committee Vice Chair</div>
+        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Milan Stocker</h3>
+        <a href="mailto:stocker8@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">stocker8@wharton.upenn.edu</a>
+      </div>
+
+      <div class="board-card">
+        <div class="board-photo"><img src="images/team/sebastian_gilmore.jpg" alt="Sebastian Gillmore" /></div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Europe Committee Vice Chair</div>
+        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Sebastian Gillmore</h3>
+        <a href="mailto:seb18@wharton.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">seb18@wharton.upenn.edu</a>
+      </div>
+
+      <div class="board-card">
+        <div class="board-photo"><img src="images/team/remi_asghar.jpg" alt="Remi Asghar" /></div>
+        <div class="eyebrow" style="color:var(--coral-ink); margin-top:18px">Investment Committee Vice Chair</div>
+        <h3 class="h-serif" style="font-size:22px; margin:8px 0 4px">Remi Asghar</h3>
+        <a href="mailto:rasghar2@sas.upenn.edu" class="mono" style="font-size:11px; color:var(--coral-ink); text-decoration:none">rasghar2@sas.upenn.edu</a>
       </div>
 
     </div>
